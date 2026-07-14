@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.local
+
+# Sensitive data and generated outputs
+CSF DATA.xlsx
+Nipun Talika.pdf
+*.pdf
+*.png
+
+# OS files
+.DS_Store
+Thumbs.db
